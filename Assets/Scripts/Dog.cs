@@ -36,6 +36,29 @@ public class Dog : MonoBehaviour
         energy = Mathf.Min(energy + 10f, 100f);
     }
 
+    [ContextMenu("Play")]
+    public void Play()
+    {
+        if (!isAlive) return;
+        energy -= 15f;
+        fullness -= 5f;
+    }
+
+    [ContextMenu("Sleep")]
+    public void Sleep()
+    {
+        if (!isAlive) return;
+        energy = Mathf.Min(energy + 30f, 100f);
+    }
+
+    [ContextMenu("Bathe")]
+    public void Bathe()
+    {
+        if (!isAlive) return;
+        hygiene = 100f;
+        energy -= 10f;
+    }
+
     void Die(string cause)
     {
         isAlive = false;
