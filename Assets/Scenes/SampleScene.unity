@@ -2380,6 +2380,7 @@ GameObject:
   - component: {fileID: 1765495125}
   - component: {fileID: 1765495124}
   - component: {fileID: 1765495126}
+  - component: {fileID: 1765495127}
   m_Layer: 0
   m_Name: Dog
   m_TagString: Untagged
@@ -2483,6 +2484,30 @@ MonoBehaviour:
   energyLoss: 1
   fullnessLoss: 1
   hygieneLoss: 0.5
+--- !u!114 &1765495127
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1765495123}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 08478e030d32b13478387301c31e67e9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DogAnimation
+  stand: {fileID: 21300000, guid: e0c27560d09cf4d4cb735d7a752c163e, type: 3}
+  wag: {fileID: 21300000, guid: 659fc47b625cad1488a4906f7be9dbcd, type: 3}
+  blink: {fileID: 21300000, guid: 18b95a42d01dbf04798643d103515757, type: 3}
+  walk:
+  - {fileID: 21300000, guid: 92eca020e574c9b45881e709a684712e, type: 3}
+  - {fileID: 21300000, guid: c56d0ac889316784f98b119f975f3eaa, type: 3}
+  - {fileID: 21300000, guid: 85f5d9f6b171d654f896aebeb0686b3f, type: 3}
+  - {fileID: 21300000, guid: 578a620c4e247614d893032c43a6ece4, type: 3}
+  startX: 12
+  stopX: 0
+  walkSpeed: 2
+  stepSpeed: 8
 --- !u!1 &1771321349
 GameObject:
   m_ObjectHideFlags: 0
